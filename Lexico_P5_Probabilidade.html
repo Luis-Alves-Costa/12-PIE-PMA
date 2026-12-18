@@ -343,6 +343,132 @@ html.mar .barra,html.mar #progresso,html.mar #dica,html.mar #linhaQ,html.mar #lg
 #cartao[data-reforco="2"] .vizcv{max-width:300px}
 #cartao.reforcou .def{animation:surgir .9s ease}
 .formula{unicode-bidi:isolate;white-space:nowrap}
+
+/* ================= TEMA «TERRACOTA» (dez. 2026) — terracota · branco · papel · ardósia · carvão ================= */
+:root,:root:not([data-theme="light"]){
+  --tc:#E36743;--tc2:#C9502E;--tc3:#F6CDBB;--tc4:#FBE8DF;--papel:#F0EEE9;--ard1:#85989E;--ard2:#516566;--carvao:#313334;--rosa:#E9D3D8;
+  --bg:#F0EEE9;--fg:#313334;--card:#FFFFFE;--ac:#E36743;--mut:#6E7375;--ln:#E6E1DA;--hi:#C9502E;
+  --laje1:#F4F2EE;--laje2:#E4E0D9;--sulcoE:rgba(49,51,52,.16);--sulcoC:rgba(255,255,255,.9);--sombraLaje:rgba(49,51,52,.2);color-scheme:light}
+@media (prefers-color-scheme:dark){:root,:root:not([data-theme="light"]){
+  --bg:#F0EEE9;--fg:#313334;--card:#FFFFFE;--ac:#E36743;--mut:#6E7375;--ln:#E6E1DA;--hi:#C9502E;
+  --laje1:#F4F2EE;--laje2:#E4E0D9;--sulcoE:rgba(49,51,52,.16);--sulcoC:rgba(255,255,255,.9);--sombraLaje:rgba(49,51,52,.2);color-scheme:light}}
+:root{--letra:"Calibri Light",Calibri,Carlito,"Avenir Next","Segoe UI Light","Segoe UI","Helvetica Neue",system-ui,sans-serif}
+/* página: terracota com grelha fina, como na amostra */
+html.mar body,body{background-color:var(--tc)}
+html.mar body::before{background:
+  linear-gradient(rgba(255,255,255,.10) 1px,transparent 1px) 0 0/56px 56px,
+  linear-gradient(90deg,rgba(255,255,255,.10) 1px,transparent 1px) 0 0/56px 56px,
+  radial-gradient(120% 90% at 50% 0%,#EA7553 0%,#E36743 55%,#D85D3A 100%)!important;filter:none!important;opacity:1!important;inset:0!important}
+/* cabeçalho institucional: faixa e filete na paleta */
+header.header-institucional{border-bottom:4px solid var(--tc)!important}
+header.header-institucional .banner-ufcd{background:var(--tc4)!important;color:#8A3A22!important;border:1px solid var(--tc3)}
+/* barra de topo */
+html.mar .barra h1{color:#fff;text-shadow:0 1px 2px rgba(120,40,20,.35);font-weight:600;letter-spacing:.01em}
+html.mar .barra h1 small{color:#FFE3D8;font-weight:300}
+html.mar #dica,html.mar #progresso,html.mar .lg{color:#FFF6F2;text-shadow:0 1px 2px rgba(120,40,20,.35)}
+.icone{background:#FFFFFE;border:0;color:var(--carvao);border-radius:12px;box-shadow:0 2px 6px rgba(120,40,20,.18)}
+.icone.on{background:var(--carvao);color:#fff;border:0}
+.btn{background:var(--tc);color:#fff;border-radius:12px;font-weight:600;letter-spacing:.01em;box-shadow:0 3px 0 var(--tc2),0 6px 14px rgba(120,40,20,.18)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--tc2)}
+.btn.mic{background:var(--carvao);box-shadow:0 3px 0 #1d1f20,0 6px 14px rgba(0,0,0,.18)}
+.btn.sec,.sec{background:#FFFFFE;border:1px solid var(--ln);color:var(--carvao);border-radius:12px}
+input{border:0;border-radius:999px;background:#FFFFFE;box-shadow:0 2px 8px rgba(120,40,20,.16);padding:11px 18px}
+#linhaQ .btn{border-radius:999px}
+/* palco: o «tabuleiro» em ardósia, como a estante da amostra */
+html.mar #palco{border-radius:28px;overflow:hidden;background:linear-gradient(180deg,var(--ard1) 0%,var(--ard2) 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 18px 40px rgba(90,30,15,.25)}
+html.mar #palco #deserto,html.mar #palco #tela{-webkit-mask-image:none;mask-image:none}
+#nivel{color:#EAF0F1}
+/* palavras: pílulas lisas, papel e terracota, sem borracha */
+.pal > span{color:var(--carvao)!important;font-weight:400;background:var(--c)!important;
+  text-shadow:none!important;box-shadow:0 0 0 1.5px rgba(255,255,255,.95),0 4px 10px rgba(30,35,38,.25)!important}
+.pal > span::after{display:none}
+.pal.mod > span b{opacity:.7}
+.pal.realce > span{box-shadow:0 0 0 3px #fff,0 10px 22px rgba(30,35,38,.35)!important}
+.pal.alvo > span{animation:alvoT .7s ease-in-out 3}
+@keyframes alvoT{50%{box-shadow:0 0 0 10px rgba(227,103,67,.45),0 8px 18px rgba(0,0,0,.2)}}
+.pal.origem > span{box-shadow:0 0 0 3px #fff,0 0 22px 8px rgba(255,255,255,.55),0 8px 18px rgba(30,35,38,.3)!important}
+#nucleo{color:#fff;text-shadow:none;background:radial-gradient(120% 120% at 50% 20%,#EA7553,var(--tc) 60%,var(--tc2))!important;
+  box-shadow:0 0 0 4px rgba(255,255,255,.9),0 10px 26px rgba(30,35,38,.35)}
+#nucleo small,#nucleo em{opacity:.85}
+/* folhas (janelas) brancas, limpas, com filete terracota */
+html.mar .folha{background:#FFFFFE;backdrop-filter:none;border-radius:26px 26px 0 0;
+  box-shadow:0 -2px 0 var(--tc) inset,0 -18px 50px rgba(90,30,15,.30)}
+html.mar .folha::before{display:none}
+.folha h2{font-weight:600;color:var(--carvao);letter-spacing:-.005em}
+.chip{background:color-mix(in srgb,var(--c,#F6CDBB) 75%,#fff);color:var(--carvao);font-weight:600;border-radius:999px}
+.folha .def.destaque{color:#8A3A22;border-left-color:var(--tc)}
+.folha[dir="rtl"] .def.destaque{border-right-color:var(--tc)}
+#cartao[data-reforco="2"] .def{color:#8A3A22}
+html.mar .vizcv{-webkit-mask-image:none;mask-image:none;background:linear-gradient(180deg,#FFFFFE,var(--papel));box-shadow:inset 0 0 0 1px var(--ln);border-radius:18px}
+.glosa{color:var(--ard2);background:rgba(133,152,158,.16)}
+.def.destaque .glosa{color:var(--ard2)}
+.acoes{background:#FFFFFE}
+/* verificação: opções */
+.opcoes button{background:var(--papel);border:1.5px solid transparent}
+.opcoes button b{background:var(--carvao);color:#fff}
+.opcoes button:hover:not([disabled]){border-color:var(--tc3)}
+.opcoes button.certa{border-color:#5E8C7A;background:#E3EEE9}.opcoes button.certa b{background:#5E8C7A}
+.opcoes button.escolhida:not(.certa){border-color:#D9A8B4;background:#F6E9EC}
+#retorno.ok{color:#3F6E5C} #retorno.nao{color:#8C4A5C}
+/* progresso e relógio */
+#progresso .barraP{background:rgba(255,255,255,.35)}
+#progresso .barraP i{background:linear-gradient(90deg,#FFFFFE,#FFE3D8)}
+#pRelogio{background:#FFFFFE;color:var(--carvao);border:0;font-weight:600}
+/* abertura e escolha de língua */
+#abertura{background:radial-gradient(ellipse at 50% 35%,rgba(227,103,67,.72),rgba(150,55,30,.9))!important;backdrop-filter:blur(3px)}
+#abertura h2{color:#fff;text-shadow:none;font-weight:600}
+#abertura .sub{color:#FFE3D8;text-shadow:none}
+.painel{background:#FFFFFE!important;color:var(--carvao)!important;box-shadow:0 6px 16px rgba(90,30,15,.28)!important;border-radius:16px!important}
+.painel::after{display:none}
+.painel span{text-shadow:none!important;font-weight:600}
+.painel .bandeiraFundo{opacity:.18!important}
+#aberturaNome{background:#FFFFFE;box-shadow:0 14px 36px rgba(90,30,15,.3)}
+#aberturaNome label{color:var(--carvao);font-weight:600}
+#linguas .grelhaL button,.linhaL button,#pop button{background:var(--papel);border-color:transparent}
+#pop{border:0;box-shadow:0 18px 44px rgba(30,35,38,.3)}
+/* pétalas de tradução */
+.petala{color:var(--carvao)!important;background:#FFFFFE!important;box-shadow:0 0 0 1px rgba(255,255,255,.8),0 6px 14px rgba(30,35,38,.3)!important;-webkit-mask-image:none;mask-image:none}
+#petalas svg.espiral path{stroke:rgba(255,255,255,.75);filter:none}
+/* rodapé ∪ ∩ */
+#rodape button{color:var(--carvao);background:#FFFFFE;box-shadow:0 2px 6px rgba(90,30,15,.2)}
+#rodape .sep{color:#FFE3D8;text-shadow:none}
+#operador .opSimb,#operador .opTexto{color:#8A3A22}
+#operador .opCtx{background:var(--papel)}
+.sugestao{background:var(--tc4);box-shadow:none;border:1px solid var(--tc3)}
+
+html.mar #palco #deserto{filter:grayscale(1) blur(2px) brightness(.85)!important;opacity:.35;mix-blend-mode:luminosity}
+
+/* ===== fundo «Areia» (versão 3, escolhida a 18/12/2026) ===== */
+html.mar body,body{background-color:#F3E3C8}
+html.mar body::before{background:
+  linear-gradient(rgba(140,95,50,.07) 1px,transparent 1px) 0 0/56px 56px,
+  linear-gradient(90deg,rgba(140,95,50,.07) 1px,transparent 1px) 0 0/56px 56px,
+  radial-gradient(120% 90% at 50% 0%,#F8ECD8 0%,#F3E3C8 60%,#EBD6B5 100%)!important}
+html.mar .barra h1{color:var(--carvao);text-shadow:none}
+html.mar .barra h1 small{color:#7A6A55}
+html.mar #dica,html.mar #progresso,html.mar .lg{color:var(--carvao);text-shadow:none}
+html.mar .lg b{color:var(--carvao)}
+#progresso .barraP{background:rgba(49,51,52,.12)}
+#progresso .barraP i{background:linear-gradient(90deg,#F0A487,var(--tc))}
+.icone{box-shadow:0 2px 6px rgba(120,90,50,.18)}
+input{box-shadow:0 2px 8px rgba(120,90,50,.16)}
+html.mar #palco{box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),0 18px 40px rgba(120,90,50,.28)}
+html.mar .folha{box-shadow:0 -2px 0 var(--tc) inset,0 -18px 50px rgba(120,90,50,.30)}
+#abertura{background:radial-gradient(ellipse at 50% 35%,rgba(243,227,200,.82),rgba(214,190,150,.94))!important}
+#abertura h2{color:var(--carvao)}
+#abertura .sub{color:#6B5B46}
+.painel{box-shadow:0 6px 16px rgba(120,90,50,.25)!important}
+#rodape .sep{color:#7A6A55}
+#rodape button{box-shadow:0 2px 6px rgba(120,90,50,.2)}
+/* relatório */
+#relatorio h3{color:#8A3A22}
+#relatorio .cartoes div{background:var(--papel);border-color:var(--ln)}
+#relatorio .cartoes b{color:var(--tc2)}
+#relatorio th{background:var(--tc4)}
+#relatorio th,#relatorio td{border-color:var(--ln)}
+#relatorio .barraD{background:linear-gradient(90deg,#F6CDBB,#E36743)}
+#relatorio .carregar{border-color:var(--tc3);background:var(--tc4)}
+
 </style>
 </head>
 <body>
@@ -1618,8 +1744,8 @@ const VW = 640, VH = 400;
 function cores(){
   const cs = getComputedStyle(document.documentElement), g = n => cs.getPropertyValue(n).trim();
   return { tinta:g('--fg')||'#2a2f38', linha:g('--ln')||'#d5d9df', mut:g('--mut')||'#667',
-    azul:'#5b8def', laranja:'#f08a5d', verde:'#4fb286', roxo:'#9b7fd4', amarelo:'#e3ac2f', rosa:'#e86f9a',
-    azulc:'#d6e5fc', laranjac:'#fde2d4', verdec:'#d5f0e3', roxoc:'#e8e0fb', amareloc:'#fbefc8', rosac:'#fbdde8' };
+    azul:'#516566', laranja:'#E36743', verde:'#5E8C7A', roxo:'#8C6A7E', amarelo:'#D49A3A', rosa:'#C9707E',
+    azulc:'#DCE3E4', laranjac:'#F8DDD2', verdec:'#DDE9E3', roxoc:'#EADFE5', amareloc:'#F5E6C4', rosac:'#F3DADF' };
 }
 const ease = p => 1 - Math.pow(1 - p, 3);
 const lerpN = (a,b,t) => a + (b-a)*t;
@@ -2106,7 +2232,7 @@ D_.amortizacao = (x, C, v, p) => {
   txt(x, '■ juro', 50, 24, C.laranja, 18, 'left', '700'); txt(x, '■ amortização', 150, 24, C.azul, 18, 'left', '700'); txt(x, 'prestação constante', VW - 30, 24, C.tinta, 17, 'right');
 };
 D_.depreciacao = (x, C, v, p) => D_.bar(x, C, { v:[1200,900,600,300,0], l:['início','1 ano','2 anos','3 anos','4 anos'], valores:['1200 €','900 €','600 €','300 €','0 €'] }, p);
-D_.ponto = (x, C, v, p) => D_.fn(x, C, { fs:[{f:'2000 + 10*x', c:'#f08a5d', rot:'custos'},{f:'20*x', c:'#5b8def', rot:'receitas'}], d:[0,350], pts:[[200,4000,'ponto crítico: 200 unidades']] }, p);
+D_.ponto = (x, C, v, p) => D_.fn(x, C, { fs:[{f:'2000 + 10*x', c:'#E36743', rot:'custos'},{f:'20*x', c:'#516566', rot:'receitas'}], d:[0,350], pts:[[200,4000,'ponto crítico: 200 unidades']] }, p);
 D_.cambio = (x, C, v, p) => D_.bar(x, C, { v:[200, 216], l:['200 €','em dólares'], valores:['200 €','216 US$'], h:1 }, p);
 
 /* ---------- predefinições usadas pelos termos ---------- */
@@ -2138,8 +2264,8 @@ const VZ = {
   fn_modulo:{t:'fn', fs:[{f:'Math.abs(x)'}], d:[-4,4]}, fn_inversa:{t:'fn', fs:[{f:'2*x+1', rot:'f'},{f:'(x-1)/2', rot:'f⁻¹'},{f:'x', tracejado:true, c:'#9aa3ad', rot:'y = x'}], d:[-3,4], y:[-3,4]},
   fn_ramos:{t:'fn', fs:[{f:'x<=4 ? 10 : 10 + 1.5*(x-4)'}], d:[0,8]}, fns_comparar:{t:'fn', fs:[{f:'1+x', rot:'linear'},{f:'Math.pow(1.5,x)', rot:'exponencial'},{f:'1+2*Math.log(1+x)', rot:'logarítmico'},{f:'12/(1+11*Math.exp(-0.9*x))', rot:'logístico'}], d:[0,8], y:[0,14]},
   logistica:{t:'fn', fs:[{f:'5000/(1+49*Math.exp(-0.8*x))'},{f:'5000', tracejado:true, c:'#9aa3ad', rot:'capacidade de carga'}], d:[0,12], y:[0,5600], pts:[[4.86,2500,'inflexão']]},
-  secante:{t:'fn', fs:[{f:'x*x'},{f:'4*x-3', c:'#f08a5d', rot:'secante'}], d:[-1,4], y:[-1,12], pts:[[1,1,''],[3,9,'']]},
-  tangente_curva:{t:'fn', fs:[{f:'x*x'},{f:'2*x-1', c:'#f08a5d', rot:'tangente'}], d:[-1,3.5], y:[-2,10], pts:[[1,1,'declive 2']]},
+  secante:{t:'fn', fs:[{f:'x*x'},{f:'4*x-3', c:'#E36743', rot:'secante'}], d:[-1,4], y:[-1,12], pts:[[1,1,''],[3,9,'']]},
+  tangente_curva:{t:'fn', fs:[{f:'x*x'},{f:'2*x-1', c:'#E36743', rot:'tangente'}], d:[-1,3.5], y:[-2,10], pts:[[1,1,'declive 2']]},
   otim:{t:'fn', fs:[{f:'x*(20-x)'}], d:[0,20], pts:[[10,100,'área máxima: 10 × 10']]},
   seq_pa:{t:'fn', fs:[{f:'0'}], d:[0,8], y:[0,32], pts:[[1,3,''],[2,7,''],[3,11,''],[4,15,''],[5,19,''],[6,23,''],[7,27,'+4 em cada passo']]},
   seq_pg:{t:'fn', fs:[{f:'0'}], d:[0,6], y:[0,170], pts:[[1,2,''],[2,6,''],[3,18,''],[4,54,''],[5,162,'×3 em cada passo']]},
@@ -2257,7 +2383,7 @@ D_.maquina = (x, C, v, p) => {
 const CINZA_ORIG = '#9aa3ad';
 Object.assign(VZ, {
   sag_funcao:{ t:'sagital', A:['1','2','3'], B:['a','b','c','d'], e:[[0,0],[1,1],[2,1]], nota:'cada objeto tem uma e uma só imagem' },
-  sag_nao_funcao:{ t:'sagital', A:['1','2','3'], B:['a','b','c'], e:[[0,0],[0,2],[1,1]], corSeta:['#e86f9a','#e86f9a','#f08a5d'], nota:'1 tem duas imagens e 3 não tem imagem: não é função', notaCor:'erro' },
+  sag_nao_funcao:{ t:'sagital', A:['1','2','3'], B:['a','b','c'], e:[[0,0],[0,2],[1,1]], corSeta:['#C9707E','#C9707E','#E36743'], nota:'1 tem duas imagens e 3 não tem imagem: não é função', notaCor:'erro' },
   sag_objeto:{ t:'sagital', A:['1','2','3'], B:['a','b','c','d'], e:[[0,0],[1,1],[2,1]], realA:[1], realB:[1], nota:'o objeto 2 tem imagem b:  f(2) = b' },
   sag_dominio:{ t:'sagital', A:['1','2','3'], B:['a','b','c','d'], e:[[0,0],[1,1],[2,1]], realA:[0,1,2], rotA:'domínio', rotB:'conjunto de chegada', nota:'D = {1, 2, 3}' },
   sag_contradominio:{ t:'sagital', A:['1','2','3'], B:['a','b','c','d'], e:[[0,0],[1,1],[2,1]], realB:[0,1], nota:'contradomínio D′ = {a, b} ⊂ conjunto de chegada' },
@@ -2320,7 +2446,7 @@ D_.vo = (x, C, v, p) => {
     txt(x, 'Ω', OM.x + 16, OM.y + 22, C.tinta, 22, 'left', '600');
   } else {
     if(s > 0){
-      x.save(); x.globalAlpha = .75*s; x.fillStyle = '#f2c14e';
+      x.save(); x.globalAlpha = .75*s; x.fillStyle = '#D49A3A';
       const R = v.r;
       if(R === 'A' || R === 'contido'){ x.fill(cA()); }
       else if(R === 'contrario'){ x.fill(fora(cA), 'evenodd'); }
@@ -2359,7 +2485,7 @@ D_.escala = (x, C, v, p) => {
   });
   const m = v.m || [[1/6, 'sair 6'], [.5, 'sair par'], [5/6, 'não sair 6']];
   m.forEach(([t, l], i) => { const k = fz5(p, .55 + i*.12, .7 + i*.12); if(k <= 0) return;
-    const px = sx(t*ease(k)); circ(x, px, y, 11, '#f2c14e', C.tinta, 2);
+    const px = sx(t*ease(k)); circ(x, px, y, 11, '#D49A3A', C.tinta, 2);
     if(k >= 1) txt(x, l, px, y + 78 + (i % 2)*24, C.azul, 17, 'center', '600'); });
 };
 /* lançamento de dois dados: tabela 6 × 6 */
@@ -2369,7 +2495,7 @@ D_.dois = (x, C, v, p) => {
   txt(x, '+', x0 + c/2, y0 + c/2, C.mut, 20, 'center', '700');
   const n = Math.floor(36*fz5(p, 0, .75));
   for(let k=0;k<n;k++){ const i = Math.floor(k/6) + 1, j = k % 6 + 1, s = i + j, ok = s === alvo; if(ok) fav++;
-    x.fillStyle = ok && p > .8 ? '#f2c14e' : (i + j) % 2 ? C.azulc : '#ffffff'; x.fillRect(x0 + j*c, y0 + i*c, c - 2, c - 2);
+    x.fillStyle = ok && p > .8 ? '#D49A3A' : (i + j) % 2 ? C.azulc : '#ffffff'; x.fillRect(x0 + j*c, y0 + i*c, c - 2, c - 2);
     txt(x, String(s), x0 + j*c + c/2 - 1, y0 + i*c + c/2, C.tinta, 18, 'center', ok && p > .8 ? '700' : ''); }
   if(p > .9) txt(x, 'P(soma ' + alvo + ') = ' + fav + '/36' + (alvo === 7 ? ' = 1/6' : ''), VW/2, VH - 26, C.tinta, 22, 'center', '700');
 };
@@ -2555,12 +2681,12 @@ function temaEm(mi, lg){ return lg !== 'pt' && typeof TEMAS_TR !== 'undefined' &
 const clamp = (v,a,b) => Math.min(b, Math.max(a, v));
 const suave = t => t*t*(3 - 2*t);
 const NIVEL = ['núcleo','frequente','comum','especializado'];
-const PASTEL_NIVEL = ['#ffd2c2','#ffe6a3','#c8ebd3','#cfe0fb'];
+const PASTEL_NIVEL = ['#F6CDBB','#F3E3C8','#DCE3E4','#EAD6DB'];
 /* cada círculo lexical tem o seu pastel: do quente (mais provável) ao frio (mais raro) */
-const PASTEL_ANEL = ['#ffc6b4','#ffd9a8','#fbeb9e','#dcf0a9','#bfe8cc','#b8e2ec','#c8d7fa','#d8ccf7','#eecdee'];
+const PASTEL_ANEL = ['#FFFFFE','#FBE3D8','#F6CDBB','#F3E3C8','#F0EEE9','#E3E8E9','#D3DCDE','#EAD6DB','#F2D9CC'];
 const corAnel = (r, n) => PASTEL_ANEL[n <= 1 ? 0 : Math.round(r/(n - 1)*(PASTEL_ANEL.length - 1))];
 const probAnel = (r, n) => { const P = tr('prob'); return P[n <= 1 ? 0 : Math.round(r/(n - 1)*(P.length - 1))]; };
-const PASTEL_MOD = { P:'#ffd2c2', grupos:['#cfe0fb','#c8ebd3','#e4d8fb','#ffe6a3','#fcd4e4','#c9eef0'] };
+const PASTEL_MOD = { P:'#F6CDBB', grupos:['#DCE3E4','#F3E3C8','#EAD6DB','#FBE3D8','#E3EEE9','#F0EEE9'] };
 const corModulo = (m, i) => m.tipo === 'obrigatório' ? PASTEL_MOD.P : PASTEL_MOD.grupos[i % PASTEL_MOD.grupos.length];
 MODS.forEach((m, i) => m.cor = corModulo(m, i));
 
@@ -2829,11 +2955,11 @@ function pintarFundo(zz, sd, ap, lex, esp, rev, fL, pp){
     tx.clip('evenodd');
     if(MODO_FUNDO === 'pedra'){
       const L = cinzaDe(k);                                                       // cinzas de pedra, mais escuros para fora
-      tx.globalAlpha *= 0.86; tx.fillStyle = `hsl(35 4% ${L}%)`; tx.fillRect(-20, -20, W + 40, H + 40);
+      tx.globalAlpha *= 0.92; tx.fillStyle = `hsl(193 ${10 + k*0.6}% ${L - 14}%)`; tx.fillRect(-20, -20, W + 40, H + 40);
       if(IMG.cinza.complete && IMG.cinza.naturalWidth){
         const pat = tx.createPattern(IMG.cinza, 'repeat'), esc = (0.55 + (k % 3)*0.22)*Math.pow(zz, -0.3), ang = k*41 + rot*0.5;
         if(pat.setTransform) pat.setTransform(new DOMMatrix().translateSelf(cx + k*57, cy + k*31).rotateSelf(ang).scaleSelf(esc));
-        tx.globalCompositeOperation = 'overlay'; tx.fillStyle = pat; tx.fillRect(-20, -20, W + 40, H + 40);
+        tx.globalCompositeOperation = 'soft-light'; tx.globalAlpha *= 0.22; tx.fillStyle = pat; tx.fillRect(-20, -20, W + 40, H + 40);
         tx.globalCompositeOperation = 'source-over';
       }
       const R1 = Math.max(A, B)*g1, R0 = Math.max(A, B)*g0, gr = tx.createRadialGradient(cx, cy, R0, cx, cy, R1);   // relevo do bordo
